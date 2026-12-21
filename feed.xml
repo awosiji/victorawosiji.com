@@ -3,7 +3,7 @@
   <channel>
     <title>Victor Awosiji</title>
     <link>https://victorawosiji.com/</link>
-    <description>Writing at the intersection of AI, geoscience, subsurface systems, and natural hydrogen.</description>
+    <description>Writing and technical projects at the intersection of AI, geoscience, subsurface systems, and natural hydrogen.</description>
     <language>en-us</language>
     <atom:link href="https://victorawosiji.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -19,6 +19,13 @@
       <guid isPermaLink="true">https://victorawosiji.com/natural-hydrogen-wont-replace-natural-gas</guid>
       <pubDate>Thu, 30 Apr 2026 00:00:00 GMT</pubDate>
       <description>The U.S. Geological Survey's 2024 estimate puts enough natural hydrogen in the Earth's crust to last 701,031 years. The number is real. The conclusion drawn from it is wrong.</description>
+    </item>
+    <item>
+      <title>Accelerating CO2 Storage Simulation with Deep Learning Surrogates</title>
+      <link>https://victorawosiji.com/projects/co2-storage-surrogates</link>
+      <guid isPermaLink="true">https://victorawosiji.com/projects/co2-storage-surrogates</guid>
+      <pubDate>Mon, 08 Dec 2025 00:00:00 GMT</pubDate>
+      <description>Comparing a 3D Residual U-Net and a 3D patch-based Transformer trained on 1,000 GEOS multiphase flow simulations for geological CO2 storage.</description>
     </item>
   </channel>
 </rss>
