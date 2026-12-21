@@ -4,3 +4,21 @@ Energy Comparison/
 figures/
 .DS_Store
 context.md
+local only/
+
+# Local runtime, cache, and editor artifacts
+.venv/
+.env
+.env.local
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.vscode/
+.idea/
+Thumbs.db
+*.tmp
+*.log

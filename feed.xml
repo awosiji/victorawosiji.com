@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Victor Awosiji</title>
+    <link>https://victorawosiji.com/</link>
+    <description>Writing at the intersection of AI, geoscience, subsurface systems, and natural hydrogen.</description>
+    <language>en-us</language>
+    <atom:link href="https://victorawosiji.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The Biggest Near-Term Threat to Closed AI Labs</title>
+      <link>https://victorawosiji.com/the-biggest-near-term-threat-to-closed-ai-labs</link>
+      <guid isPermaLink="true">https://victorawosiji.com/the-biggest-near-term-threat-to-closed-ai-labs</guid>
+      <pubDate>Fri, 27 Nov 2026 18:37:00 GMT</pubDate>
+      <description>Who is the biggest near-term threat to closed, pure-play token providers? Not rival foundation labs. It's domain scientists and engineers graduating from frontier APIs to specialized vertical models.</description>
+    </item>
+    <item>
+      <title>Natural Hydrogen Won't Replace Natural Gas. It Doesn't Need To.</title>
+      <link>https://victorawosiji.com/natural-hydrogen-wont-replace-natural-gas</link>
+      <guid isPermaLink="true">https://victorawosiji.com/natural-hydrogen-wont-replace-natural-gas</guid>
+      <pubDate>Thu, 30 Apr 2026 00:00:00 GMT</pubDate>
+      <description>The U.S. Geological Survey's 2024 estimate puts enough natural hydrogen in the Earth's crust to last 701,031 years. The number is real. The conclusion drawn from it is wrong.</description>
+    </item>
+  </channel>
+</rss>
