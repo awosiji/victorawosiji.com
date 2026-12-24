@@ -55,6 +55,9 @@
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-56GN4GD8QS"></script>
 <script>
+  if (location.hostname !== 'victorawosiji.com' && location.hostname !== 'www.victorawosiji.com') {
+    window['ga-disable-G-56GN4GD8QS'] = true;
+  }
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
